@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.2.2](https://github.com/gufranco/kiyome/compare/v2.2.1...v2.2.2) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([046f106](https://github.com/gufranco/kiyome/commit/046f1065fc392f876c1b92ee37b97f16eb6b5d1f))
+
 ## [2.2.1](https://github.com/gufranco/kiyome/compare/v2.2.0...v2.2.1) (2026-11-11)
 
 
